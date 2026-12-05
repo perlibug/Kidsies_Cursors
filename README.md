@@ -1,72 +1,91 @@
 <div align="center">
 
-# 🧸 Kidsies Cursors
+<img src="banner.svg" alt="Kidsies Cursors" width="100%">
 
-**For fans of the Kidsies!**
+<br>
 
-Kidsies working for you as your full-time slave!
+![cute](https://img.shields.io/badge/100%25-cute-ff6f91?style=for-the-badge)
+![kidsies](https://img.shields.io/badge/kidsies-3%20cursors-ffb3c6?style=for-the-badge)
+![windows](https://img.shields.io/badge/for-Windows-a0c4ff?style=for-the-badge)
+
+**Kidsies working for you as your full-time slave!** 🧸
 
 </div>
 
----
+<p align="center">⋆｡°✩ 🧸 ✩°｡⋆ ˚ʚ♡ɞ˚ ⋆｡°✩ 🧸 ✩°｡⋆</p>
 
-## 🦁 Socksies
-
-<table>
-  <tr>
-    <td align="center" width="220">
-      <img src="https://github.com/user-attachments/assets/ffa02178-4ada-405a-b467-1807d82a4f52" alt="Socksies" width="180" height="180"><br>
-    </td>
-    <td align="center" width="220">
-      <img src="https://github.com/user-attachments/assets/064daaf6-2d28-4094-88a7-7e93cd9afef6" alt="Socksies cursor" width="180" height="180"><br>
-    </td>
-  </tr>
-</table>
-
-⬇️ [Download Socksies Cursor](socksies.cur)
-
-## 🥑 Zollstock
+## ♡ 🦁 Socksies ♡
 
 <table>
   <tr>
     <td align="center" width="220">
-      <img src="examples/zs.png" alt="Zollstock" width="180" height="180"><br>
+      <img src="https://github.com/user-attachments/assets/ffa02178-4ada-405a-b467-1807d82a4f52" alt="Socksies" width="180" height="180">
     </td>
     <td align="center" width="220">
-      <img src="examples/zs2.png" alt="Zollstock cursor (white)" width="180" height="180"><br>
+      <img src="https://github.com/user-attachments/assets/064daaf6-2d28-4094-88a7-7e93cd9afef6" alt="Socksies cursor" width="180" height="180">
     </td>
   </tr>
 </table>
 
-⬇️ [Download Zollstock Cursor](zs.cur)
+🎀 [Download Socksies Cursor](socksies.cur)
 
-## 🦣 Chienda
+## ˚₊‧ 🥑 Zollstock ‧₊˚
 
 <table>
   <tr>
     <td align="center" width="220">
-      <img src="examples/chienda.png" alt="Chienda cursor (black)" width="180" height="180"><br>
+      <img src="examples/zs.png" alt="Zollstock" width="180" height="180">
     </td>
     <td align="center" width="220">
-      <img src="examples/chienda2.png" alt="Chienda cursor (white)" width="180" height="180"><br>
+      <img src="examples/zs2.png" alt="Zollstock cursor (white)" width="180" height="180">
     </td>
   </tr>
 </table>
 
-⬇️ [Download Chienda Cursor](chienda.cur)
+🎀 [Download Zollstock Cursor](zs.cur)
 
----
+## ⋆˙⟡ 🦣 Chienda ⟡˙⋆
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="examples/chienda.png" alt="Chienda cursor (black)" width="180" height="180">
+    </td>
+    <td align="center" width="220">
+      <img src="examples/chienda2.png" alt="Chienda cursor (white)" width="180" height="180">
+    </td>
+  </tr>
+</table>
+
+🎀 [Download Chienda Cursor](chienda.cur)
+
+## ✧˖° 🐾 Kimo °˖✧
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="examples/kimo.png" alt="Kimo" width="180" height="180">
+    </td>
+    <td align="center" width="220">
+      <img src="examples/kimo2.png" alt="Kimo cursor" width="180" height="180">
+    </td>
+  </tr>
+</table>
+
+🎀 [Download Kimo Cursor](kimo.cur)
+
+<p align="center">⋆｡°✩ 🧸 ✩°｡⋆ ˚ʚ♡ɞ˚ ⋆｡°✩ 🧸 ✩°｡⋆</p>
 
 ## 🛠️ How to install
 
-1. Download the `.cur` file of your favourite Kidsie
+1. Download the `.cur` file of your favourite Kidsie 💕
 2. Move it to `C:\Windows\Cursors`
 3. Open **Control Panel** → **Mouse** → **Pointers** tab
 4. Select **Normal Select** → click **Browse…** → pick the Kidsies cursor
 5. Press **OK** and enjoy 🎉
 
 > [!TIP]
-> Click **Save As…** in the Pointers tab to save your Kidsies scheme, so you can switch back to it anytime.
+> Click **Save As…** in the Pointers tab to save your Kidsies scheme, so you can switch back to it anytime ♡
 
 <details>
 <summary>❓ The cursor doesn't show up?</summary>
@@ -77,7 +96,7 @@ Kidsies working for you as your full-time slave!
 
 </details>
 
----
+<p align="center">⋆｡°✩ 🧸 ✩°｡⋆ ˚ʚ♡ɞ˚ ⋆｡°✩ 🧸 ✩°｡⋆</p>
 
 <div align="center">
 <sub>Made with 💖 for the Kidsies</sub>
