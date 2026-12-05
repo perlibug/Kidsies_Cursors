@@ -1,22 +1,26 @@
-**for fans of the kidsies!**
-
-go to C:\Windows\Cursors and add the .cur file in there so you can have the kidsies working for you as your full-time slave!
-after, go to control panel -> mouse -> change mouse settings -> pointers tab -> select the cursor you want and press ok :) 
-
 <div align="center">
-🧸 Kidsies Cursors
+
+# 🧸 Kidsies Cursors
+
+**For fans of the Kidsies!**
+
+Kidsies working for you as your full-time slave!
+
 </div>
+
+---
 
 ## 🦁 Socksies
 
 <table>
   <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/ffa02178-4ada-405a-b467-1807d82a4f52" alt="Socksies" height="180"><br>
+    <td align="center" width="220">
+      <img src="https://github.com/user-attachments/assets/ffa02178-4ada-405a-b467-1807d82a4f52" alt="Socksies" width="180" height="180"><br>
       <sub><b>Picture</b></sub>
     </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/064daaf6-2d28-4094-88a7-7e93cd9afef6" alt="Socksies 2" height="180"><br>
+    <td align="center" width="220">
+      <img src="https://github.com/user-attachments/assets/064daaf6-2d28-4094-88a7-7e93cd9afef6" alt="Socksies cursor" width="180" height="180"><br>
+      <sub><b>Cursor</b></sub>
     </td>
   </tr>
 </table>
@@ -27,14 +31,60 @@ after, go to control panel -> mouse -> change mouse settings -> pointers tab -> 
 
 <table>
   <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/c4211ec0-b09d-47df-bed2-5090a8df26fd" alt="Zollstock" height="180"><br>
+    <td align="center" width="220">
+      <img src="examples/zs.png" alt="Zollstock" width="180" height="180"><br>
       <sub><b>Picture</b></sub>
     </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/38a2a6de-7d8d-4099-8388-0246a3f10b89" alt="Zollstock 2" height="180"><br>
+    <td align="center" width="220">
+      <img src="examples/zs2.png" alt="Zollstock cursor (white)" width="180" height="180"><br>
+      <sub><b>White</b></sub>
     </td>
   </tr>
 </table>
 
 ⬇️ [Download Zollstock Cursor](zs.cur)
+
+## 🦣 Chienda
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="examples/chienda.png" alt="Chienda cursor (black)" width="180" height="180"><br>
+      <sub><b>Black</b></sub>
+    </td>
+    <td align="center" width="220">
+      <img src="examples/chienda2.png" alt="Chienda cursor (white)" width="180" height="180"><br>
+      <sub><b>White</b></sub>
+    </td>
+  </tr>
+</table>
+
+⬇️ [Download Chienda Cursor](chienda.cur)
+
+---
+
+## 🛠️ How to install
+
+1. Download the `.cur` file of your favourite Kidsie
+2. Move it to `C:\Windows\Cursors`
+3. Open **Control Panel** → **Mouse** → **Pointers** tab
+4. Select **Normal Select** → click **Browse…** → pick the Kidsies cursor
+5. Press **OK** and enjoy 🎉
+
+> [!TIP]
+> Click **Save As…** in the Pointers tab to save your Kidsies scheme, so you can switch back to it anytime.
+
+<details>
+<summary>❓ The cursor doesn't show up?</summary>
+
+- Make sure the file ends with `.cur` (not `.cur.txt`)
+- Copying into `C:\Windows\Cursors` needs admin rights. You can also keep the file anywhere and pick it with **Browse…**
+- After choosing the cursor, don't forget to press **Apply** or **OK**
+
+</details>
+
+---
+
+<div align="center">
+<sub>Made with 💖 for the Kidsies</sub>
+</div>
