@@ -59,7 +59,7 @@
 
 🎀 [Download Chienda Cursor](chienda.cur)
 
-## ✧˖° 🐾 Kimo °˖✧
+## ✧˖°🦎 Kimo °˖✧
 
 <table>
   <tr>
