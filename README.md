@@ -4,11 +4,7 @@ go to C:\Windows\Cursors and add the .cur file in there so you can have the kids
 after, go to control panel -> mouse -> change mouse settings -> pointers tab -> select the cursor you want and press ok :) 
 
 <div align="center">
-
-# 🧸 Kidsies Cursors
-
-**For fans of the Kidsies!** Let them work for you as your full-time mouse slave 🖱️
-
+🧸 Kidsies Cursors
 </div>
 
 ---
@@ -29,7 +25,7 @@ after, go to control panel -> mouse -> change mouse settings -> pointers tab -> 
 
 ⬇️ [Download Socksies Cursor](socksies.cur)
 
-## 📏 Zollstock
+## 🥑 Zollstock
 
 <table>
   <tr>
