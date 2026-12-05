@@ -40,3 +40,7 @@ after, go to control panel -> mouse -> change mouse settings -> pointers tab -> 
 </table>
 
 ⬇️ [Download Zollstock Cursor](zs.cur)
+
+
+<img width="68" height="65" alt="chienda2" src="https://github.com/user-attachments/assets/9664f839-62b3-47c5-9e69-2f92b7403b71" />
+<img width="56" height="59" alt="chienda" src="https://github.com/user-attachments/assets/7ab51b97-e15c-43ba-a7e8-d6528b5989f5" />
