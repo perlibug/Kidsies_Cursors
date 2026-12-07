@@ -8,13 +8,11 @@
 ![kidsies](https://img.shields.io/badge/kidsies-3%20cursors-ffb3c6?style=for-the-badge)
 ![windows](https://img.shields.io/badge/for-Windows-a0c4ff?style=for-the-badge)
 
-**Kidsies working for you as your full-time slave!** 🧸
+**Kidsies working for you as your full-time slave!** 
 
 </div>
 
-<p align="center">⋆｡°✩ 🧸 ✩°｡⋆ ˚ʚ♡ɞ˚ ⋆｡°✩ 🧸 ✩°｡⋆</p>
-
-## ♡ 🦁 Socksies ♡
+## 🦁 Socksies
 
 <table>
   <tr>
@@ -29,7 +27,7 @@
 
 🎀 [Download Socksies Cursor](socksies.cur)
 
-## ˚₊‧ 🥑 Zollstock ‧₊˚
+## 🥑 Zollstock
 
 <table>
   <tr>
@@ -44,7 +42,7 @@
 
 🎀 [Download Zollstock Cursor](zs.cur)
 
-## ⋆˙⟡ 🦣 Chienda ⟡˙⋆
+## 🦣 Chienda
 
 <table>
   <tr>
@@ -59,7 +57,7 @@
 
 🎀 [Download Chienda Cursor](chienda.cur)
 
-## ✧˖°🦎 Kimo °˖✧
+## 🦎 Kimo
 
 <table>
   <tr>
@@ -74,7 +72,20 @@
 
 🎀 [Download Kimo Cursor](kimo.cur)
 
-<p align="center">⋆｡°✩ 🧸 ✩°｡⋆ ˚ʚ♡ɞ˚ ⋆｡°✩ 🧸 ✩°｡⋆</p>
+## 🧸 Groovy
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <img src="examples/groovy.png" alt="groovy" width="180" height="180">
+    </td>
+    <td align="center" width="220">
+      <img src="examples/groovy2.png" alt="groovy cursor" width="180" height="180">
+    </td>
+  </tr>
+</table>
+
+🎀 [Download Groovy Cursor](groovy.cur)
 
 ## 🛠️ How to install
 
@@ -95,8 +106,6 @@
 - After choosing the cursor, don't forget to press **Apply** or **OK**
 
 </details>
-
-<p align="center">⋆｡°✩ 🧸 ✩°｡⋆ ˚ʚ♡ɞ˚ ⋆｡°✩ 🧸 ✩°｡⋆</p>
 
 <div align="center">
 <sub>Made with 💖 for the Kidsies</sub>
